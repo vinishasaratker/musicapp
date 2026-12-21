@@ -1,3 +1,5 @@
-2026/12/19-18:49:30.868 5990 Reusing MANIFEST C:\Users\VINISHA\OneDrive\Desktop\MUSICAPP\backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/MANIFEST-000001
-2026/12/19-18:49:30.869 5990 Recovering log #3
-2026/12/19-18:49:30.869 5990 Reusing old log C:\Users\VINISHA\OneDrive\Desktop\MUSICAPP\backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/000003.log 
+2026/12/20-22:21:08.270 662c Recovering log #3
+2026/12/20-22:21:08.270 662c Level-0 table #3: started
+2026/12/20-22:21:08.274 662c Level-0 table #3: 378 bytes OK
+2026/12/20-22:21:08.288 662c Delete type=0 #3
+2026/12/20-22:21:08.288 662c Delete type=3 #1

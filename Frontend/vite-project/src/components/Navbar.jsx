@@ -2,7 +2,7 @@
 import React from "react";
 import { Search, UserCircle, Bell } from "lucide-react";
 import { useNavigate } from "react-router-dom";
-
+import { User } from "lucide-react";
 function Navbar() {
 
   const navigate = useNavigate();
@@ -25,10 +25,12 @@ function Navbar() {
           <Bell size={20} />
         </button>
 
-        <button className="profile-btn">
-          <UserCircle size={24} />
-          <span>Guest</span>
-        </button>
+        <button
+      className="profile-btn"
+      onClick={() => navigate("/login")}
+    >
+      <User size={20} />
+    </button>
 
       </div>
 

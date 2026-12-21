@@ -3,7 +3,7 @@ import React from "react";
 import { Library as LibraryIcon } from "lucide-react";
 import SongCard from "../components/SongCard";
 
-function Library({ songs = [], onPlay }) {
+function Library({ songs = [], onPlay, onLike }) {
 
   return (
     <div className="page-content">
@@ -32,6 +32,7 @@ function Library({ songs = [], onPlay }) {
               key={song.id}
               song={song}
               onPlay={onPlay}
+              onLike={onLike}
             />
           ))}
 

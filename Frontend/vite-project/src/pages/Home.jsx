@@ -3,7 +3,7 @@ import React from "react";
 import { Play } from "lucide-react";
 import SongCard from "../components/SongCard";
 
-function Home({ songs, onPlay }) {
+function Home({ songs, onPlay, onLike }) {
 
   return (
     <div className="page-content">
@@ -49,6 +49,7 @@ function Home({ songs, onPlay }) {
               key={song.id}
               song={song}
               onPlay={onPlay}
+              onLike={onLike}
             />
           ))}
 
@@ -70,6 +71,7 @@ function Home({ songs, onPlay }) {
               key={song.id}
               song={song}
               onPlay={onPlay}
+              onLike={onLike}
             />
           ))}
 

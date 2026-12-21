@@ -17,3 +17,13 @@
 2026-12-19 13:19:30.855: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-19 13:19:30.855: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-19 14:26:31.466: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-20 16:51:08.251: [INFO] CurrentProfilePath: C:\Users\VINISHA\OneDrive\Desktop\MUSICAPP\backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-20 16:51:08.251: [INFO] Profiles total count: 1
+2026-12-20 16:51:08.251: [INFO] Profile: name=Profile 1 path=C:\Users\VINISHA\OneDrive\Desktop\MUSICAPP\backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T12:44:35.852Z
+2026-12-20 16:51:08.251: [INFO] LastUsedProfileDir: C:\Users\VINISHA\OneDrive\Desktop\MUSICAPP\backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-20 16:51:08.251: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\VINISHA\OneDrive\Desktop\MUSICAPP\backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T12:44:35.852Z
+2026-12-20 16:51:08.251: [INFO] OnDoneLoading sync enabled: 0
+2026-12-20 16:51:08.251: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-20 16:51:08.251: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-20 16:51:08.252: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-20 17:06:27.424: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

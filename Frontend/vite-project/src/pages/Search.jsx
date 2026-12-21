@@ -3,7 +3,7 @@ import React, { useState } from "react";
 import { Search as SearchIcon } from "lucide-react";
 import SongCard from "../components/SongCard";
 
-function Search({ songs = [], onPlay }) {
+function Search({ songs = [], onPlay, onLike }) {
 
   const [query, setQuery] = useState("");
 
@@ -49,6 +49,7 @@ function Search({ songs = [], onPlay }) {
               key={song.id}
               song={song}
               onPlay={onPlay}
+              onLike={onLike}
             />
 
           ))}

@@ -1,3 +1,5 @@
-2026/12/19-18:49:30.857 5990 Reusing MANIFEST C:\Users\VINISHA\OneDrive\Desktop\MUSICAPP\backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB/MANIFEST-000001
-2026/12/19-18:49:30.858 5990 Recovering log #3
-2026/12/19-18:49:30.858 5990 Reusing old log C:\Users\VINISHA\OneDrive\Desktop\MUSICAPP\backend\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB/000003.log 
+2026/12/20-22:21:08.239 4c58 Recovering log #3
+2026/12/20-22:21:08.239 4c58 Level-0 table #3: started
+2026/12/20-22:21:08.243 4c58 Level-0 table #3: 136 bytes OK
+2026/12/20-22:21:08.257 4c58 Delete type=0 #3
+2026/12/20-22:21:08.257 4c58 Delete type=3 #1

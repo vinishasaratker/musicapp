@@ -714,3 +714,107 @@ button {
   gap: 15px;
 
 }
+
+/* Liked Songs Page */
+
+.liked-page {
+  padding: 30px;
+  min-height: 100vh;
+  color: white;
+  background: linear-gradient(180deg, #243c35 0%, #121212 45%);
+}
+
+.liked-page h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.liked-page p {
+  color: #b3b3b3;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+/* Songs Grid */
+
+.liked-page .song-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 22px;
+  margin-top: 25px;
+}
+
+/* Empty Liked Songs */
+
+.liked-page h3 {
+  text-align: center;
+  color: #b3b3b3;
+  margin-top: 80px;
+  font-size: 20px;
+}
+
+/* Song Card */
+
+.liked-page .song-card {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.liked-page .song-card:hover {
+  background: rgba(255, 255, 255, 0.13);
+  transform: translateY(-5px);
+}
+
+.liked-page .song-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.liked-page .song-card h3 {
+  margin-top: 12px;
+  text-align: left;
+  color: white;
+  font-size: 16px;
+}
+
+.liked-page .song-card p {
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* Liked Songs Sidebar */
+
+.liked-songs-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 15px;
+  margin: 8px 10px;
+  color: #b3b3b3;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.liked-songs-link svg {
+  color: #ff4d6d;
+  transition: 0.3s ease;
+}
+
+.liked-songs-link:hover {
+  background: #282828;
+  color: white;
+}
+
+.liked-songs-link:hover svg {
+  transform: scale(1.15);
+  color: #ff1744;
+}

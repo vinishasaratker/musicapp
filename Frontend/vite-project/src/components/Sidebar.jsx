@@ -1,6 +1,8 @@
 
 import React from "react";
 import { NavLink } from "react-router-dom";
+import { Link } from "react-router-dom";
+
 import {
   Music2,
   Home,
@@ -48,10 +50,10 @@ function Sidebar() {
           Create Playlist
         </button>
 
-        <button className="sidebar-button">
+        {/* <button className="sidebar-button">
           <Heart size={20} />
           Liked Songs
-        </button>
+        </button> */}
 
       </div>
 
@@ -69,6 +71,11 @@ function Sidebar() {
         </NavLink>
       </div>
 
+
+<Link to="/liked" className="liked-songs-link">
+  <Heart size={20} />
+  <span>Liked Songs</span>
+</Link>
     </aside>
   );
 }
