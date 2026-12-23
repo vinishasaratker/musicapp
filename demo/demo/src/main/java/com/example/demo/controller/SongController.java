@@ -9,7 +9,7 @@ import com.example.demo.repository.SongRepository;
 
 @RestController
 @RequestMapping("/api/songs")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "${FRONTEND_URL:http://localhost:5173}")
 public class SongController {
 
     private final SongRepository songRepository;
