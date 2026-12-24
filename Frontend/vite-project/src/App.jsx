@@ -84,7 +84,7 @@ function App() {
       (song) => song.id === currentSong.id
     );
 
-    const previousIndex =
+const previousIndex =
       (currentIndex - 1 + songs.length) % songs.length;
 
     setCurrentSong(songs[previousIndex]);
