@@ -1,7 +1,9 @@
+
+
 import axios from "axios";
 
 const API = axios.create({
-    baseURL: "http://localhost:8081/api"
+    baseURL: "https://musicapp-rvdp.onrender.com/api"
 });
 
 export default API;
